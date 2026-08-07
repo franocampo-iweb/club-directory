@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Coding Club", "description": "Weekly coding sessions, code reviews, and hackathons for students who want hands-on practice beyond class.", "meetingDay": "Tuesdays" },
+  { "id": 2, "name": "Robotics Society", "description": "Design, build, and compete with robots. Open to all skill levels, no prior electronics experience required.", "meetingDay": "Thursdays" },
+  { "id": 3, "name": "Design Guild", "description": "UI/UX and graphic design practice through real briefs, portfolio critiques, and guest speaker sessions.", "meetingDay": "Wednesdays" },
+  { "id": 4, "name": "Esports Club", "description": "Casual and competitive gaming, inter-university tournaments, and community game nights.", "meetingDay": "Fridays" },
+  { "id": 5, "name": "Photography Circle", "description": "Campus photo walks, editing workshops, and an annual student exhibit.", "meetingDay": "Mondays" }
+]
